@@ -1,0 +1,11 @@
+{
+  "servers": [
+    {
+      "name": "engram",
+      "description": "Enterprise memory MCP",
+      "transport": "stdio",
+      "command": "engram",
+      "args": ["mcp"]
+    }
+  ]
+}
